@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Drag and drop styles */
+.drag-active {
+  border-color: #3b82f6 !important;
+  background-color: #eff6ff !important;
+}
+
+/* Loading animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.loading-pulse {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Textarea focus styles */
+textarea:focus {
+  outline: none;
+  ring: 2px;
+  ring-color: #3b82f6;
+}
+
+/* Monospace text for code/technical content */
+textarea.font-mono, .font-mono {
+  font-family: 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'Courier New', monospace;
+  font-feature-settings: 'liga' 0; /* Disable ligatures for code */
+  letter-spacing: -0.01em; /* Tighter spacing for monospace */
+}
+
+/* Preserve whitespace and formatting */
+.whitespace-pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Improve text rendering for code */
+code, pre, .code-text {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeSpeed;
+}
+
+/* Privacy section animations - Performance optimized */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+
+/* Interactive privacy card - Minimal transitions for performance */
+.privacy-card {
+  transition: border-color 0.15s ease;
+}
+
+/* Reduce motion for low-end devices */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Mobile optimization - Disable ALL heavy animations on small screens */
+@media (max-width: 768px) {
+  /* Disable transform animations */
+  .privacy-card:hover {
+    transform: none !important;
+    box-shadow: none !important;
+    scale: none !important;
+  }
+  
+  /* Disable badge animations */
+  .shield-badge {
+    animation: none !important;
+  }
+  
+  /* Disable button scale on hover */
+  button:hover {
+    transform: none !important;
+    scale: none !important;
+  }
+  
+  /* Disable fade animations */
+  .animate-fadeIn {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+  
+  /* Reduce loading animation */
+  .loading-pulse {
+    animation: pulse 2s ease-in-out infinite !important;
+  }
+  
+  /* Disable hover effects on upload area */
+  .privacy-card {
+    transition: none !important;
+  }
+}
+
+/* Tablet - Partial optimizations */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .privacy-card:hover {
+    transform: scale(1.01) !important;
+  }
+}
+
+.privacy-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Shield badge pulse animation */
+@keyframes shieldPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.shield-badge {
+  animation: shieldPulse 2s ease-in-out infinite;
+}

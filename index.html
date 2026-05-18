@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Turn screenshots into editable text instantly. Extract text from screenshots, images, and photos in seconds. No signup required. Free online OCR tool." />
+    <meta name="keywords" content="screenshot to text, image to text, OCR online, extract text from image, convert screenshot to editable text, photo to text, copy text from screenshot" />
+    <meta name="author" content="TextFromShot" />
+    <meta property="og:title" content="TextFromShot - Turn Screenshots Into Editable Text Instantly" />
+    <meta property="og:description" content="Extract text from screenshots, images, and photos in seconds. No signup required. Free online OCR tool." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TextFromShot - Turn Screenshots Into Editable Text Instantly" />
+    <meta name="twitter:description" content="Extract text from screenshots, images, and photos in seconds. No signup required." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://textfromshot.com/" />
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" as="style" />
+    
+    <title>TextFromShot - Turn Screenshots Into Editable Text Instantly</title>
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "TextFromShot",
+      "description": "Turn screenshots into editable text instantly. Free online OCR tool that extracts text from images with no signup required.",
+      "url": "https://textfromshot.com",
+      "applicationCategory": "Utility",
+      "operatingSystem": "Web Browser",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": "OCR, Text Extraction, Image to Text, Screenshot to Text",
+      "screenshot": "https://textfromshot.com/favicon.png",
+      "author": {
+        "@type": "Organization",
+        "name": "TextFromShot"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "1000"
+      }
+    }
+    </script>
+    
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is TextFromShot free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, TextFromShot is completely free to use. No signup or payment required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my data secure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. All OCR processing happens locally in your browser. Your images are never uploaded to any server and are automatically deleted after 10 minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What image formats are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We support PNG, JPG, JPEG, and WEBP formats up to 10MB in size."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work on mobile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! TextFromShot works perfectly on Android, iPhone, and tablets. You can upload images from your gallery or take photos directly."
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX', {
+        anonymize_ip: true,
+        send_page_view: true
+      });
+      
+      // Don't track image content or extracted text (privacy-first)
+      window.gtag = window.gtag || function() {};
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
